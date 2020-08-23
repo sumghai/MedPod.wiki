@@ -1,4 +1,9 @@
-The MedPod is balanced with respect to [its source material](https://en.wikipedia.org/wiki/Elysium_(film)) and a typical RimWorld playthrough. As such, the mod is already configured in the manner in which it is meant to be played, and no mod options are provided for ease of gameplay.
+The MedPod is balanced with respect to:
+* Its source material, the 2013 science fiction film [_Elysium_](https://en.wikipedia.org/wiki/Elysium_(film))
+* Other mods from the _Lethe: Lost Technologies of the United Colonial Federation_ series (e.g. Replimat)
+* A typical RimWorld playthrough, where players are expected to take some time before reaching the Spacer/GlitterTech technology level
+
+As such, the mod is already configured in the manner in which it is meant to be played, and no mod options are provided for ease of use.
 
 However, knowledgeable users may wish to adjust the performance of their MedPod(s) to their own liking. This can be done through [XML PatchOperations](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations), which is safer than directly editing the mod's XML defs.
 
@@ -30,6 +35,6 @@ Whereas the regular `MedPodStandard` version leaves the parameters unspecified, 
 ```
 
 ## If you really, really insist...
-Should you wish to tweak these values yourself, the recommendation is for you to create your own personal tweaks mod, and include a patch file targeting the MedPod mod that points to the specific MedPod model(s) (e.g. `MedPodStandard` or `MedPodLux`) to be modified. 
+Should a player wish to tweak these values themselves for "game balance" reasons, the recommendation is to create a own personal tweaks mod, and include a patch file targeting the MedPod mod that points to the specific MedPod model(s) (e.g. `MedPodStandard` or `MedPodLux`) to be modified. 
 
-Specifics are left as an exercise for you.
+Specifics are left as an exercise for these players.
