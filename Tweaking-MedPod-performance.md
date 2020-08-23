@@ -29,10 +29,7 @@ Whereas the regular `MedPodStandard` version leaves the parameters unspecified, 
 </li>
 ```
 
-## Rationale for the current default values
-* The diagnosis and healing times are based on the author's observation of the MedPods used in the [_Elysium_ (2013) film](https://en.wikipedia.org/wiki/Elysium_(film)), where diseases and injuries ranging from skin cancer and leukemia to faces completely shredded by grenades were diagnosed and healed in less than a minute, accounting for variations in the speed of the film's narrative.
-* Diagnosis mode currently only uses around 500 W, as it simply scans the patient at a power level and resolution comparable to that of a _Star Trek_ tricorder
-* Treatment mode currently only uses around 2000 W, as the fictional Atomic Cellular Regeneration technology stimulates and guides the patient's body to heal at a vastly accelerated rate, and _**does not**_ convert energy to matter in the case of regenerating missing organs and body parts.
+## If you really, really insist...
+Should you wish to tweak these values yourself, the recommendation is for you to create your own personal tweaks mod, and include a patch file targeting the MedPod mod that points to the specific MedPod model(s) (e.g. `MedPodStandard` or `MedPodLux`) to be modified. 
 
-## But if you really, really insist...
-Should you wish to tweak these values yourself, the recommendation is for players to create their own personal tweaks mod, and include a patch file targeting the MedPod mod that points to the specific MedPod model(s) (e.g. `MedPodStandard` or `MedPodLux`) to be modified.
+Specifics are left as an exercise for you.
