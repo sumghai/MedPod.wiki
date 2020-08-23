@@ -3,10 +3,10 @@ By default, MedPods automatically heal virtually all diseases, injuries and othe
 However, due to the myriad of ways mod authors may (sometimes improperly) design their mods, MedPods may sometimes treat and/or ignore the wrong hediffs. While the MedPod mod is periodically updated with patches for popular third-party mods, it is preferable that mod authors ensure compatibility with MedPod on their end.
 
 ## Contents
-[Ignoring or Blacklisting a hediff](#ignoring-or-blacklisting-a-hediff)
-Whitelisting a hediff
-Blacklisting a race
-Putting it all together
+* [Ignoring or Blacklisting a hediff](#ignoring-or-blacklisting-a-hediff)
+* [Whitelisting a hediff](#whitelisting-a-hediff)
+* [Blacklisting a race](#blacklisting-a-race)
+* [Putting it all together](#putting-it-all-together)
 
 ## Ignoring or Blacklisting a hediff
 If your hediff is not a disease, injury or an otherwise "bad" condition, the simplest way to tell MedPods not to remove it from a pawn during treatment is to use RimWorld's built-in `<isBad>` tag and set it to **`false`**:
