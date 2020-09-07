@@ -34,6 +34,8 @@ Whereas the regular `MedPodStandard` version leaves the parameters unspecified, 
 </li>
 ```
 
+Note that [time in RimWorld isn't quite the same as time in the real world](https://rimworldwiki.com/wiki/Time) - for instance, the average hediff healing time of 10 seconds is actually ~15 in-universe minutes as experienced by the pawn within the game world. This is actually already far slower than how the MedPod from _Elysium_ actually runs, but is (again) chosen as the default as a balance between gameplay and accuracy to the source material.
+
 ## If you really, really insist...
 Should a player wish to tweak these values themselves for "game balance" reasons, the recommendation is to create a own personal tweaks mod, and include a patch file targeting the MedPod mod that points to the specific MedPod model(s) (e.g. `MedPodStandard` or `MedPodLux`) to be modified. 
 
