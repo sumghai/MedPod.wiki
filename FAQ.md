@@ -1,6 +1,6 @@
 #### Q: Why is the MedPod so unbalanced/overpowered/broken?
 A: The MedPod is already balanced with respect to:
-* The original MedPod from the _Elysium_ film
+* The original MedPod from the [_Elysium_](https://en.wikipedia.org/wiki/Elysium_(film)) film
 * Other mods from the _Lethe: Lost Technologies of the United Colonial Federation_ series (e.g. Replimat)
 * A typical RimWorld playthrough, where players are expected to take some time before reaching the Spacer/GlitterTech technology level
 
