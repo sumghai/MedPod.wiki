@@ -17,7 +17,7 @@ Parameter|Description|Unit|Default Value|Max Allowed Value
 `healingModePowerConsumption`|The amount of power this MedPod will draw from the power grid while operating in Treatment mode.|Watts (W)|2000|(none)
 
 For example, the `MedPodLux` variant has custom values specified to make it run faster at the cost of higher power consumption:
-```
+```xml
 <li Class="MedPod.CompProperties_MedPodSettings">
     <maxDiagnosisTime>3.75</maxDiagnosisTime>
     <maxPerHediffHealingTime>7.5</maxPerHediffHealingTime>
@@ -28,7 +28,7 @@ For example, the `MedPodLux` variant has custom values specified to make it run 
 
 Whereas the regular `MedPodStandard` version leaves the parameters unspecified, which automatically causes the MedPod to fall back to their default values:
 
-```
+```xml
 <li Class="MedPod.CompProperties_MedPodSettings">
     <!-- Use default values -->
 </li>
