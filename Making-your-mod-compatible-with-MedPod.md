@@ -51,6 +51,7 @@ Conversely, you may have an otherwise "good" hediff that you want the MedPod to 
 If you have a hediff that should stop pawns from using MedPods _at all_, you can add the hediff to the MedPod's internal `usageBlockingHediffs` blacklist in your mod's compatibility patch:
 ```xml
 <!-- Example: Prevent pawns from being rescued to MedPods if they are unconscious from Android Tier's Surrogate Remote Control hediff -->
+
 <li Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[@Name="MedPodBedBase"]/comps/li[@Class="MedPod.CompProperties_TreatmentRestrictions"]/usageBlockingHediffs</xpath>
     <value>
