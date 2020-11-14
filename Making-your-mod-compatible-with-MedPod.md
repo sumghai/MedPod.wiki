@@ -5,12 +5,13 @@ However, due to the myriad of ways mod authors may (sometimes improperly) design
 ## Contents
 * [Ignoring or Blacklisting a hediff](#ignoring-or-blacklisting-a-hediff)
 * [Whitelisting a hediff](#whitelisting-a-hediff)
+* [Preventing pawns with certain hediffs from using MedPods](#preventing-pawns-with-certain-hediffs-from-using-MedPods)
 * [Blacklisting a race](#blacklisting-a-race)
 * [Putting it all together](#putting-it-all-together)
 
 ## Ignoring or Blacklisting a hediff
 If your hediff is not a disease, injury or an otherwise "bad" condition, the simplest way to tell MedPods not to remove it from a pawn during treatment is to use RimWorld's built-in `<isBad>` tag and set it to **`false`**:
-```
+```xml
 <HediffDef>
     <defName>NotABadHediff</defName>
     <label>Not a bad hediff</label>
@@ -24,7 +25,7 @@ If your hediff is not a disease, injury or an otherwise "bad" condition, the sim
 If `<isBad>` is not specified, RimWorld will by default assume that your hediff has `<isBad>true</isBad>`, and thus flag it to be removed by MedPods. 
 
 However, if your hediff is supposed to be a "bad" health condition and you still want it to be untreatable, you will need to add the hediff to the MedPod's internal `neverTreatableHediffs` blacklist in your mod's compatibility patch:
-```
+```xml
 <!-- Example: Prevent MedPod from treating Combat Extended's WearingGasMask hediff -->
 
 <li Class="PatchOperationAdd">
@@ -36,7 +37,7 @@ However, if your hediff is supposed to be a "bad" health condition and you still
 ```
 ## Whitelisting a hediff
 Conversely, you may have an otherwise "good" hediff that you want the MedPod to always treat anyway. You can similarly add the hediff to the MedPod's internal `alwaysTreatableHediffs` blacklist in your mod's compatibility patch:
-```
+```xml
 <!-- Example: Allow MedPod to treat Combat Extended's Tranquilizer hediff -->
 
 <li Class="PatchOperationAdd">
@@ -46,11 +47,22 @@ Conversely, you may have an otherwise "good" hediff that you want the MedPod to 
     </value>
 </li>
 ```
+## Preventing pawns with certain hediffs from using MedPods
+If you have a hediff that should stop pawns from using MedPods _at all_, you can add the hediff to the MedPod's internal `usageBlockingHediffs` blacklist in your mod's compatibility patch:
+```xml
+<!-- Example: Prevent pawns from being rescued to MedPods if they are unconscious from Android Tier's Surrogate Remote Control hediff -->
+<li Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="MedPodBedBase"]/comps/li[@Class="MedPod.CompProperties_TreatmentRestrictions"]/usageBlockingHediffs</xpath>
+    <value>
+        <li>ATPP_InRemoteControlMode</li>
+    </value>
+</li>
+```
 ## Blacklisting a race
 By default, the MedPod can treat all humanoid pawns, including aliens defined using the [Humanoid Alien Races framework](https://steamcommunity.com/workshop/filedetails/?id=839005762).
 
 However, if you have a race that should not use MedPods for technical (e.g. robots, droids, androids) or other (e.g. an primitive tribal alien race that considers advanced technology to be abhorrent to their beliefs) reasons, you can add their race def to the MedPod's internal `disallowedRaces` blacklist in your mod's compatibility patch:
-```
+```xml
 <!-- Example: Prevent MedPod from treating Androids from Androids Tiers -->
 				
 <li Class="PatchOperationAdd">
@@ -67,7 +79,7 @@ However, if you have a race that should not use MedPods for technical (e.g. robo
 Pawns from blacklisted races will no longer automatically use MedPods when injured, nor can they be forced to use the MedPod using the right-click float menu.
 ## Putting it all together
 Below is an example of a compatibility patch file for a fictitious mod, which should be placed inside the `Patches` subfolder inside the mod's root directory:
-```
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 
 <!-- MedPod Compatibility Patch for MyAwesomeRace, a mod that implements a faction of eccentric high-tech alien space elves -->
@@ -96,6 +108,15 @@ Below is an example of a compatibility patch file for a fictitious mod, which sh
                     <xpath>Defs/ThingDef[@Name="MedPodBedBase"]/comps/li[@Class="MedPod.CompProperties_TreatmentRestrictions"]/alwaysTreatableHediffs</xpath>
                     <value>
                         <li>MyAwesomeRace_WoohooPowderHigh</li>
+                    </value>
+                </li>
+
+                <!-- Prevent space elves with the hediff from the Sacred Implant of MeNoHeal from ever using MedPods -->
+
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[@Name="MedPodBedBase"]/comps/li[@Class="MedPod.CompProperties_TreatmentRestrictions"]/usageBlockingHediffs</xpath>
+                    <value>
+                        <li>MyAwesomeRace_HediffDef_MeNoHeal</li>
                     </value>
                 </li>
             
