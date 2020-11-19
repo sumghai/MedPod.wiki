@@ -14,7 +14,7 @@ A: No, the use of consumables is not planned. The original MedPod from the _Elys
 ***
 
 #### Q: Isn't the MedPod using too little energy to regenerate body parts?
-A: No, the MedPod does not convert electricity to tissue/mass, as that would actually require astronomical amounts of electricity to do so (as per the mass-energy equivalence expression E=mc<sup>2</sup>.
+A: No, the MedPod does not convert electricity to tissue/mass, as that would actually require astronomical amounts of electricity to do so (as per the mass-energy equivalence expression E=mc<sup>2</sup>).
 
 Instead, the MedPod simply stimulates and guides the patient's own healing, albeit at a vastly accelerated rate than is naturally possible, much like Geckos regenerating lost tails.
 
