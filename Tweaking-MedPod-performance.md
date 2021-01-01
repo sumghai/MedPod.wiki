@@ -13,16 +13,16 @@ Parameter|Description|Unit|Default Value|Max Allowed Value
 -|-|-|-|-
 `maxDiagnosisTime`|How long it takes for this MedPod to diagnose a patient|seconds (s)|5|30
 `maxPerHediffHealingTime`|How long it takes (on average) for this MedPod to treat each medical condition on a patient.<br><br>Note that this is scaled according to the severity of the condition - for instance, less severe injuries will take less time to treat.|seconds (s)|10|30
-`diagnosisModePowerConsumption`|The amount of power this MedPod will draw from the power grid while operating in Diagnosis mode.|Watts (W)|500|(none)
-`healingModePowerConsumption`|The amount of power this MedPod will draw from the power grid while operating in Treatment mode.|Watts (W)|2000|(none)
+`diagnosisModePowerConsumption`|The amount of power this MedPod will draw from the power grid while operating in Diagnosis mode.|Watts (W)|8000|(none)
+`healingModePowerConsumption`|The amount of power this MedPod will draw from the power grid while operating in Treatment mode.|Watts (W)|32000|(none)
 
 For example, the `MedPodLux` variant has custom values specified to make it run faster at the cost of higher power consumption:
 ```xml
 <li Class="MedPod.CompProperties_MedPodSettings">
     <maxDiagnosisTime>3.75</maxDiagnosisTime>
     <maxPerHediffHealingTime>7.5</maxPerHediffHealingTime>
-    <diagnosisModePowerConsumption>750</diagnosisModePowerConsumption>
-    <healingModePowerConsumption>3000</healingModePowerConsumption>
+    <diagnosisModePowerConsumption>12000</diagnosisModePowerConsumption>
+    <healingModePowerConsumption>48000</healingModePowerConsumption>
 </li>
 ```
 
