@@ -39,6 +39,6 @@ Notes:
 * `maxDiagnosisTime` and `maxPerHediffHealingTime` are **hard-capped at 30 seconds**; if you try to specify a longer diagnosis or per-hediff healing time, you will see a Warning in the game's Debug Log.
 
 ## If you really, really insist...
-Should a player wish to tweak these values themselves for "game balance" reasons, the recommendation is to create a own personal tweaks mod, and include a patch file targeting the MedPod mod that points to the specific MedPod model(s) (e.g. `MedPodStandard` or `MedPodLux`) to be modified. 
+Should a player wish to tweak these values themselves for "game balance" reasons, the recommendation is to create your own personal tweaks mod, and include a patch file targeting the MedPod mod that points to the specific MedPod model(s) (e.g. `MedPodStandard` or `MedPodLux`) to be modified. 
 
 Specifics are left as an exercise for these players.
