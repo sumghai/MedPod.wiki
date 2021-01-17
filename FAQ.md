@@ -29,6 +29,16 @@ A: Several reasons:
 
 ***
 
+#### Q: Why doesn't the MedPod allow robot, android or other mechanical races?
+A: MedPods work by accelerated cellular regeneration to repair and rejuvenate the living cells and tissue in organic humanoids. Since robots, androids and other mechanical races don't have cells or organic components, MedPods shouldn't be able to treat them.
+
+***
+
+#### Q: Could you make a MedPod variant for fixing robots?
+A: No. Robot race mods already include their own ways to repair robot pawns. A universal robot repair bed is beyond the scope of this mod, and would go against the wishes of robot race mod authors.
+
+***
+
 #### Q: Could you add mod options?
 A: No, mod options are not planned. This is meant to be a far less fiddly mod than Replimat.
 
