@@ -9,6 +9,7 @@ However, knowledgeable users may wish to adjust the performance of their MedPod(
 
 ## MedPod.CompProperties_MedPodSettings
 Each type of MedPod has a `MedPod.CompProperties_MedPodSettings` Comp, with the following parameters:
+
 Parameter|Description|Unit|Default Value|Max Allowed Value
 -|-|-|-|-
 `maxDiagnosisTime`|How long it takes for this MedPod to diagnose a patient|seconds (s)|5|30
