@@ -47,6 +47,17 @@ Conversely, you may have an otherwise "good" hediff that you want the MedPod to 
     </value>
 </li>
 ```
+## Greylisting a hediff
+You may also have hediffs that should be treated only at a lower priority, so that your pawns don't immediately run to a MedPod unless they also have more urgent injuries - for example, alcohol and drug highs. These can be specified in the MedPod's internal `nonCriticalTreatableHediffs` in your mod's compatibility patch:
+```
+<li Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="MedPodBedBase"]/comps/li[@Class="MedPod.CompProperties_TreatmentRestrictions"]/nonCriticalTreatableHediffs</xpath>
+    <value>
+        <li>AlcoholHigh</li>
+        <li>AlcoholTolerance</li>
+    </value>
+</li>
+```
 ## Preventing pawns with certain hediffs from using MedPods
 If you have a hediff that should stop pawns from using MedPods _at all_, you can add the hediff to the MedPod's internal `usageBlockingHediffs` blacklist in your mod's compatibility patch:
 ```xml
@@ -109,6 +120,16 @@ Below is an example of a compatibility patch file for a fictitious mod, which sh
                     <xpath>Defs/ThingDef[@Name="MedPodBedBase"]/comps/li[@Class="MedPod.CompProperties_TreatmentRestrictions"]/alwaysTreatableHediffs</xpath>
                     <value>
                         <li>MyAwesomeRace_WoohooPowderHigh</li>
+                    </value>
+                </li>
+
+                <!-- Allow MedPod to treat Whoopee! Whiskey high and tolerance, but only if there are other critical injuries/diseases -->
+
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[@Name="MedPodBedBase"]/comps/li[@Class="MedPod.CompProperties_TreatmentRestrictions"]/nonCriticalTreatableHediffs</xpath>
+                    <value>
+                        <li>MyAwesomeRace_WhoopeeWhiskeyHigh</li>
+                        <li>MyAwesomeRace_WhoopeeWhiskeyTolerance</li>
                     </value>
                 </li>
 
