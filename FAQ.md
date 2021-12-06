@@ -39,6 +39,20 @@ A: No. Robot race mods already include their own ways to repair robot pawns. A u
 
 ***
 
+#### Q: Why doesn't the MedPod allow players to pick and choose which hediffs are allowed/prohibited from treatment?
+A: In-universe, the MedPod is designed to fully automate the treatment process, without requiring patient input of any kind.
+
+From a mod design perspective, having a saveable list of allowed/prohibited hediffs would require a large user-unfriendly switchboard of every possible hediff, and given that many third-party mods add their own diseases/injuries/hediffs, players constantly changing their modlist would result in the hediff configuration frequently errors from missing references to uninstalled mods.
+
+***
+
+#### Q: Why doesn't the MedPod respect Ideology DLC memes/precepts? (e.g. scarring for Pain is Virture, drug use for High Life)
+A: In-universe, the MedPod was developed by a spacer faction that abhors scarring and recreational drug use, and the medical bed was specifically designed to "revert" a patient to their baseline or "natural" state. Scarring and drug use are conscious individual choices that deviate from this baseline/"natural" state, and since (as mentioned previously) MedPods automatically treat patients without the need for consultation, they are regarded as ailments to be treated.
+
+This is also why MedPods will remove Vanilla Traits Expanded's Lush and Stoner traits from patients - as agreed with VTE's authors, curing a patient's underlying addictions means the traits no longer apply to them.
+
+***
+
 #### Q: Could you add mod options?
 A: No, mod options are not planned. This is meant to be a far less fiddly mod than Replimat.
 
