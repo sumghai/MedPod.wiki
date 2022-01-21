@@ -42,7 +42,7 @@ A: No. Robot race mods already include their own ways to repair robot pawns. A u
 #### Q: Why doesn't the MedPod allow players to pick and choose which hediffs are allowed/prohibited from treatment?
 A: In-universe, the MedPod is designed to fully automate the treatment process, without requiring patient input of any kind.
 
-From a mod design perspective, having a saveable list of allowed/prohibited hediffs would require a large user-unfriendly switchboard of every possible hediff, and given that many third-party mods add their own diseases/injuries/hediffs, players constantly changing their modlist would result in the hediff configuration frequently errors from missing references to uninstalled mods.
+From a mod design perspective, having a saveable list of allowed/prohibited hediffs would require a large user-unfriendly switchboard of every possible hediff, and given that many third-party mods add their own diseases/injuries/hediffs, players constantly changing their modlist would result in the hediff configuration frequently returning errors from missing references to uninstalled mods.
 
 ***
 
