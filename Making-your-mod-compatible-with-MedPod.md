@@ -5,6 +5,7 @@ However, due to the myriad of ways mod authors may (sometimes improperly) design
 ## Contents
 * [Ignoring or Blacklisting a hediff](#ignoring-or-blacklisting-a-hediff)
 * [Whitelisting a hediff](#whitelisting-a-hediff)
+* [Greylisting a hediff](#greylisting-a-hediff)
 * [Preventing pawns with certain hediffs from using MedPods](#preventing-pawns-with-certain-hediffs-from-using-MedPods)
 * [Blacklisting a race](#blacklisting-a-race)
 * [Putting it all together](#putting-it-all-together)
