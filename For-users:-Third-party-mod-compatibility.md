@@ -1,0 +1,40 @@
+By default, the MedPod mod is automatically compatible with most third-party mods that add new prosthetics, implants or non-bad hediffs. 
+
+However, compatibility patches are also included to handle special use cases, as described below.
+
+# Compatible DLCs
+|DLC|Details|
+|---|---|
+|Royalty|• MedPod Lux variant available|
+|Ideology|• MedPods will *not* respect memes/precepts (e.g. scarring for Pain is Virture, drug use for High Life)<br>• [See the FAQ for details](FAQ#q-why-doesnt-the-medpod-respect-ideology-dlc-memesprecepts-eg-scarring-for-pain-is-virture-drug-use-for-high-life)|
+|Biotech|• MedPods will always treat bio-starvation, bloodfeeder mark, gene loss shock, hemogen craving and scanning sickness hediffs<br>• MedPods will never treat gene regrowing, genetically-induced drug dependency, implanted IUD, lactating, tubal ligation and vasectomy hediffs<br>• MedPods will never treat pawns with deathresting, pregnancy labor, vat growing, vat learning and xenogermination coma hediffs<br>• MedPods will refill hemogen for Sanguophages after treatment|
+
+# Compatible mods
+|Mod|Details|
+|---|---|
+|[**Android Tiers**](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)|• Androids are blacklisted from ever using MedPods|
+|[**Androids**](https://steamcommunity.com/sharedfiles/filedetails/?id=1541064015)|• Androids and droids are blacklisted from ever using MedPods|
+|[**Androids Expanded**](https://steamcommunity.com/sharedfiles/filedetails/?id=2559677674)|• Androids and droids are blacklisted from ever using MedPods|
+|[**BloodTypes + BloodBag (Continued)**](https://steamcommunity.com/workshop/filedetails/?id=2218473451)|• MedPods will ignore the blood type hediff|
+|[**Callistan Robotics**](https://steamcommunity.com/sharedfiles/filedetails/?id=1661171313)|• Robots are blacklisted from ever using MedPods|
+|[**Combat Extended**](https://steamcommunity.com/workshop/filedetails/?id=1631756268)|• MedPods will ignore the gasmask hediffs on pawns wearing gasmasks|
+|[**Common Ailments (Continued)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2194968364)|• MedPods will always treat all common ailments|
+|[**Dubs Bad Hygiene**](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268)|• MedPods will suspend all thirst, bladder and hygiene requirements for patients|
+|[**Elite Bionics Framework**](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571)|• MedPods will correctly use EBF's own body part max health calculations|
+|[**Fallout Races: The Robots Pack 1.1**](https://steamcommunity.com/workshop/filedetails/?id=2105771457)|• Robots are blacklisted from ever using MedPods|
+|[**Humanoid Alien Races**](https://steamcommunity.com/workshop/filedetails/?id=839005762)|• Alien colonists and prisoners powered by this framework can generally use MedPods<br>• Specific alien races may be handled differently; see their respective entries for details|
+|[**infinity race**](https://steamcommunity.com/workshop/filedetails/?id=2628153067)|• Robots and mechs are blacklisted from ever using MedPods|
+|[**Mincho, The Mint Choco Slime ~ HAR ver.**](https://steamcommunity.com/workshop/filedetails/?id=2477501851)|• All mechanite-infused ice cream creatures are blacklisted from ever using MedPods|
+|[**More Persona Traits**](https://steamcommunity.com/workshop/filedetails/?id=2863308112)|• MedPods will ignore psychic drug need / addiction hediffs|
+|[**Paniel the Automata**](https://steamcommunity.com/workshop/filedetails/?id=2649305776)|• Spaniel dog loli automatons are blacklisted from ever using MedPods|
+|[**Playable Geth**](https://steamcommunity.com/workshop/filedetails/?id=1819987395)|• Geth are blacklisted from ever using MedPods|
+|[**Rabbie The Moonrabbit race**](https://steamcommunity.com/workshop/filedetails/?id=1837246563)|• MedPods will will ignore the rabbit lolis' Planetarium addiction hediff|
+|[**Rimatomics**](https://steamcommunity.com/workshop/filedetails/?id=1127530465)|• MedPods will always treat Radiation Buildup hediff|
+|[**Rimsec Security**](https://steamcommunity.com/workshop/filedetails/?id=2323762086)|• Robots are blacklisted from ever using MedPods|
+|[**Save Our Ship 2**](https://steamcommunity.com/workshop/filedetails/?id=1909914131)|• Holograms are blacklisted from ever using MedPods|
+|[**specter race**](https://steamcommunity.com/workshop/filedetails/?id=2569179454)|• Mechanical space vorlons are blacklisted from ever using MedPods|
+|[**Vanilla Factions Expanded - Pirates**](https://steamcommunity.com/workshop/filedetails/?id=2723801948)|• Pawns with Warcasket trait will never use MedPods<br>• MedPods will remove Shellcasket trait after treatment|
+|[**Vanilla Traits Expanded**](https://steamcommunity.com/workshop/filedetails/?id=2296404655)|• MedPods will remove Lush and Stoner traits after treatment|
+
+# Incompatible mods
+* None known
