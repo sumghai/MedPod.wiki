@@ -21,6 +21,7 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Common Ailments (Continued)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2194968364)|• MedPods will always treat all common ailments|
 |[**Dubs Bad Hygiene**](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268)|• MedPods will suspend all thirst, bladder and hygiene requirements for patients|
 |[**Elite Bionics Framework**](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571)|• MedPods will correctly use EBF's own body part max health calculations|
+|[**Expanded Prosthetics and Organ Engineering - Forked**](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302)|• Optimization nanobot hediffs will not cause pawns to go unconscious and get stuck in MedPods|
 |[**Fallout Races: The Robots Pack 1.1**](https://steamcommunity.com/workshop/filedetails/?id=2105771457)|• Robots are blacklisted from ever using MedPods|
 |[**Humanoid Alien Races**](https://steamcommunity.com/workshop/filedetails/?id=839005762)|• Alien colonists and prisoners powered by this framework can generally use MedPods<br>• Specific alien races may be handled differently; see their respective entries for details|
 |[**infinity race**](https://steamcommunity.com/workshop/filedetails/?id=2628153067)|• Robots and mechs are blacklisted from ever using MedPods|
