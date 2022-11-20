@@ -17,7 +17,7 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Androids Expanded**](https://steamcommunity.com/sharedfiles/filedetails/?id=2559677674)|• Androids and droids are blacklisted from ever using MedPods|
 |[**BloodTypes + BloodBag (Continued)**](https://steamcommunity.com/workshop/filedetails/?id=2218473451)|• MedPods will ignore the blood type hediff|
 |[**Callistan Robotics**](https://steamcommunity.com/sharedfiles/filedetails/?id=1661171313)|• Robots are blacklisted from ever using MedPods|
-|[**Combat Extended**](https://steamcommunity.com/workshop/filedetails/?id=1631756268)|• MedPods will ignore the gasmask hediffs on pawns wearing gasmasks|
+|[**Combat Extended**](https://steamcommunity.com/workshop/filedetails/?id=2890901044)|• MedPods will ignore the gasmask hediffs on pawns wearing gasmasks|
 |[**Common Ailments (Continued)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2194968364)|• MedPods will always treat all common ailments|
 |[**Dubs Bad Hygiene**](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268)|• MedPods will suspend all thirst, bladder and hygiene requirements for patients|
 |[**Elite Bionics Framework**](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571)|• MedPods will correctly use EBF's own body part max health calculations|
