@@ -13,7 +13,7 @@ However, compatibility patches are also included to handle special use cases, as
 |Mod|Details|
 |---|---|
 |[**Android Tiers**](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)|• Androids are blacklisted from ever using MedPods|
-|[**Androids**](https://steamcommunity.com/sharedfiles/filedetails/?id=1541064015)|• Androids and droids are blacklisted from ever using MedPods|
+|[**Androids**](https://steamcommunity.com/sharedfiles/filedetails/?id=1541064015)<br>[**Androids for RW 1.4**](https://steamcommunity.com/sharedfiles/filedetails/?id=2889326293)|• Androids and droids are blacklisted from ever using MedPods|
 |[**Androids Expanded**](https://steamcommunity.com/sharedfiles/filedetails/?id=2559677674)|• Androids and droids are blacklisted from ever using MedPods|
 |[**BloodTypes + BloodBag (Continued)**](https://steamcommunity.com/workshop/filedetails/?id=2218473451)|• MedPods will ignore the blood type hediff|
 |[**Callistan Robotics**](https://steamcommunity.com/sharedfiles/filedetails/?id=1661171313)|• Robots are blacklisted from ever using MedPods|
