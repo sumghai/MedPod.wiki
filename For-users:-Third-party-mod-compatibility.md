@@ -6,7 +6,7 @@ However, compatibility patches are also included to handle special use cases, as
 |DLC|Details|
 |---|---|
 |Royalty|• MedPod Lux variant available|
-|Ideology|• MedPods will *not* respect memes/precepts (e.g. scarring for Pain is Virture, drug use for High Life)<br>• [See the FAQ for details](FAQ#q-why-doesnt-the-medpod-respect-ideology-dlc-memesprecepts-eg-scarring-for-pain-is-virture-drug-use-for-high-life)|
+|Ideology|• MedPods will *not* respect memes/precepts (e.g. scarring for Pain is Virture, drug use for High Life), and will continue to treat the associated hediffs as usual<br>• [See the FAQ for details](FAQ#q-why-doesnt-the-medpod-respect-ideology-dlc-memesprecepts-eg-scarring-for-pain-is-virture-drug-use-for-high-life)|
 |Biotech|• MedPods will always treat bio-starvation, bloodfeeder mark, gene loss shock, hemogen craving and scanning sickness hediffs<br>• MedPods will never treat gene regrowing, genetically-induced drug dependency, implanted IUD, lactating, tubal ligation and vasectomy hediffs<br>• MedPods will never treat pawns with deathresting, pregnancy labor, vat growing, vat learning and xenogermination coma hediffs<br>• MedPods will refill hemogen for Sanguophages after treatment|
 
 # Compatible mods
