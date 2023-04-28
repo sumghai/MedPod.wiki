@@ -12,6 +12,8 @@ However, compatibility patches are also included to handle special use cases, as
 # Compatible mods
 |Mod|Details|
 |---|---|
+|[**Alpha Genes**](https://steamcommunity.com/workshop/filedetails/?id=2891845502)|• Pawns with Brittle Bones genes will not get injured when using MedPods|
+|[**Altered Carbon: Ultratech Unleashed**](https://steamcommunity.com/sharedfiles/filedetails/?id=2196278117)|• Empty sleeves will not be carried to MedPods|
 |[**Android Tiers**](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)|• Androids are blacklisted from ever using MedPods|
 |[**Androids**](https://steamcommunity.com/sharedfiles/filedetails/?id=1541064015)<br>[**Androids for RW 1.4**](https://steamcommunity.com/sharedfiles/filedetails/?id=2889326293)|• Androids and droids are blacklisted from ever using MedPods|
 |[**Androids Expanded**](https://steamcommunity.com/sharedfiles/filedetails/?id=2559677674)|• Androids and droids are blacklisted from ever using MedPods|
@@ -28,7 +30,6 @@ However, compatibility patches are also included to handle special use cases, as
 |[**infinity race**](https://steamcommunity.com/workshop/filedetails/?id=2628153067)|• Robots and mechs are blacklisted from ever using MedPods|
 |[**Miho, the celestial fox**](https://steamcommunity.com/sharedfiles/filedetails/?id=2816826107)|• MedPods will ignore the horny fox lolis' Helianto light drug addiction and tolerance hediffs|
 |[**Mincho, The Mint Choco Slime ~ HAR ver.**](https://steamcommunity.com/workshop/filedetails/?id=2477501851)|• All mechanite-infused ice cream creatures are blacklisted from ever using MedPods|
-|[**More Persona Traits**](https://steamcommunity.com/workshop/filedetails/?id=2863308112)|• MedPods will ignore psychic drug need / addiction hediffs|
 |[**Paniel the Automata**](https://steamcommunity.com/workshop/filedetails/?id=2649305776)|• Spaniel dog loli automatons are blacklisted from ever using MedPods|
 |[**Playable Geth**](https://steamcommunity.com/workshop/filedetails/?id=1819987395)|• Geth are blacklisted from ever using MedPods|
 |[**Rabbie The Moonrabbit race**](https://steamcommunity.com/workshop/filedetails/?id=1837246563)|• MedPods will will ignore the rabbit lolis' Planetarium addiction hediff|
