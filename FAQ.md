@@ -59,6 +59,13 @@ This is also why MedPods will remove Vanilla Traits Expanded's Lush and Stoner t
 
 ***
 
+#### Q: Why do MedPods increase my colony wealth so much, and trigger larger waves of raiders?
+A: This was implemented based on player feedback from Discord and private messaging.
+
+If your colony owns advanced Glittertech/Ultratech facilities such as MedPods, it would naturally attract unwanted attention of other factions, as they will envy your ability to heal nearly all ailments quickly and wonder what other wonderful toys you can afford.
+
+***
+
 #### Q: Could you add mod options?
 A: No, mod options are not planned. This is meant to be a far less fiddly mod than Replimat.
 
