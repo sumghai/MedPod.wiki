@@ -13,6 +13,8 @@ However, due to the myriad of ways mod authors may (sometimes improperly) design
   * [Blocking pawns with certain traits from using MedPods](#blocking-pawns-with-certain-traits-from-using-medpods)
 * [Races](#races)
   * [Blacklisting a race](#blacklisting-a-race)
+* [Xenotypes (Biotech DLC only)](#xenotypes-biotech-dlc-only)
+  * [Blacklisting a xenotype](blacklisting-a-xenotype)
 
 ## Hediffs
 
@@ -129,3 +131,22 @@ However, if you have a race that should not use MedPods for technical (e.g. robo
 </li>
 ```
 Pawns from blacklisted races will no longer automatically use MedPods when injured, nor can they be forced to use the MedPod using the right-click float menu.
+
+## Xenotypes (Biotech DLC only)
+
+### Blacklisting a xenotype
+By default, the MedPod can treat all humanoid pawns of any xenotype from the Biotech DLC or third-party mods.
+
+However, if you have a xenotype that should not use MedPods for technical (e.g. robots, droids, androids) reasons, you can add their xenotype def to the MedPod's internal `disallowedXenotypes` blacklist in your mod's compatibility patch:
+```xml
+<!-- Example: Prevent MedPod from treating androids from Vanilla Races Expanded - Androids -->
+				
+<li Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="MedPodBedBase"]/comps/li[@Class="MedPod.CompProperties_TreatmentRestrictions"]/disallowedXenotypes</xpath>
+    <value>
+        <li>VREA_AndroidAwakened</li>
+	<li>VREA_AndroidBasic</li>
+    </value>
+</li>
+```
+Pawns with blacklisted xenotypes will no longer automatically use MedPods when injured, nor can they be forced to use the MedPod using the right-click float menu.
