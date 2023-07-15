@@ -14,7 +14,7 @@ However, due to the myriad of ways mod authors may (sometimes improperly) design
 * [Races](#races)
   * [Blacklisting a race](#blacklisting-a-race)
 * [Xenotypes (Biotech DLC only)](#xenotypes-biotech-dlc-only)
-  * [Blacklisting a xenotype](blacklisting-a-xenotype)
+  * [Blacklisting a xenotype](#blacklisting-a-xenotype)
 
 ## Hediffs
 
