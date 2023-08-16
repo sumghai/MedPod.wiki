@@ -47,8 +47,8 @@ From a mod design perspective, having a saveable list of allowed/prohibited hedi
 
 ***
 
-#### Q: Why doesn't the MedPod allow players keep Luciferium hediffs in pawns?
-A: RimWorld's Luciferium is designed to gradually heal permanent scars/injuries/illnesses and provide buffs to various pawn capacities, at the cost of a "permanent" addiction with lethal withdrawal effects. In-universe, MedPod were developed by a spacer faction that abhors the use of mechanites, and are intended to treat these same permanent health conditions without the associated "Devil's Bargain".
+#### Q: Why does the MedPod heal Luciferium hediffs in pawns?
+A: RimWorld's Luciferium is designed to gradually heal permanent scars/injuries/illnesses and provide buffs to various pawn capacities, at the cost of a "permanent" addiction with lethal withdrawal effects. In-universe, MedPods were developed by a spacer faction that abhors the use of mechanites, and are intended to treat these same permanent health conditions without the associated "Devil's Bargain", and so will intentionally remove the Luciferium hediff.
 
 ***
 
