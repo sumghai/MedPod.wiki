@@ -7,7 +7,7 @@ However, compatibility patches are also included to handle special use cases, as
 |---|---|
 |Royalty|• MedPod Lux variant available|
 |Ideology|• MedPods will *not* respect memes/precepts (e.g. scarring for Pain is Virture, drug use for High Life), and will continue to treat the associated hediffs as usual<br>• [See the FAQ for details](FAQ#q-why-doesnt-the-medpod-respect-ideology-dlc-memesprecepts-eg-scarring-for-pain-is-virture-drug-use-for-high-life)|
-|Biotech|• MedPods will always treat bio-starvation, bloodfeeder mark, gene loss shock, hemogen craving and scanning sickness hediffs<br>• MedPods will never treat gene regrowing, genetically-induced drug dependency, implanted IUD, lactating, tubal ligation and vasectomy hediffs<br>• MedPods will never treat pawns with deathresting, pregnancy labor, vat growing, vat learning and xenogermination coma hediffs<br>• MedPods will refill hemogen for Sanguophages after treatment|
+|Biotech|• MedPods will always treat bio-starvation, bloodfeeder mark, gene loss shock, hemogen craving and scanning sickness hediffs<br>• MedPods will never treat gene regrowing, genetically-induced drug dependency, implanted IUD, lactating, tubal ligation and vasectomy hediffs<br>• MedPods will never treat pawns with deathresting, deathrest exhaustion, pregnancy labor, vat growing, vat learning and xenogermination coma hediffs<br>• MedPods will refill hemogen for Sanguophages after treatment|
 
 # Compatible mods
 |Mod|Details|
@@ -28,6 +28,7 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Fallout Races: The Robots Pack 1.1**](https://steamcommunity.com/workshop/filedetails/?id=2105771457)|• Robots are blacklisted from ever using MedPods|
 |[**Humanoid Alien Races**](https://steamcommunity.com/workshop/filedetails/?id=839005762)|• Alien colonists and prisoners powered by this framework can generally use MedPods<br>• Specific alien races may be handled differently; see their respective entries for details|
 |[**infinity race**](https://steamcommunity.com/workshop/filedetails/?id=2628153067)|• Robots and mechs are blacklisted from ever using MedPods|
+|[**Mechanite Persona Traits**](https://steamcommunity.com/sharedfiles/filedetails/?id=2901218188)|• MedPods will always treat Internal Mechanite Gestation, Mechanite Capacity and Overload Boost hediffs|
 |[**Miho, the celestial fox**](https://steamcommunity.com/sharedfiles/filedetails/?id=2816826107)|• MedPods will ignore the horny fox lolis' Helianto light drug addiction and tolerance hediffs|
 |[**Mincho, The Mint Choco Slime ~ HAR ver.**](https://steamcommunity.com/workshop/filedetails/?id=2477501851)|• All mechanite-infused ice cream creatures are blacklisted from ever using MedPods|
 |[**Paniel the Automata**](https://steamcommunity.com/workshop/filedetails/?id=2649305776)|• Spaniel dog loli automatons are blacklisted from ever using MedPods|
