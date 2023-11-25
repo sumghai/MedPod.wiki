@@ -1,3 +1,12 @@
+#### Q: Why aren't my pawns using MedPods?
+A: Make sure that:
+* The MedPod is supplied with sufficient power
+* The MedPod is not forbidden
+* Pawns have a clear unobstructed path to the MedPod (e.g. doors must be unlocked, or door access permissions mods configured to allow passage)
+* Pawns have their medical care level in the Health tab set to Industrial-tech or Best quality medicines
+
+***
+
 #### Q: Why is the MedPod so unbalanced/overpowered/broken?
 A: The MedPod is already balanced with respect to:
 * The original MedPod from the [_Elysium_](https://en.wikipedia.org/wiki/Elysium_(film)) film
