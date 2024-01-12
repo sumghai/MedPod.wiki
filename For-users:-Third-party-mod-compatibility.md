@@ -22,6 +22,7 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Callistan Robotics**](https://steamcommunity.com/sharedfiles/filedetails/?id=1661171313)|• Robots are blacklisted from ever using MedPods|
 |[**Combat Extended**](https://steamcommunity.com/workshop/filedetails/?id=2890901044)|• MedPods will ignore the gasmask hediffs on pawns wearing gasmasks|
 |[**Common Ailments (Continued)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2194968364)|• MedPods will always treat all common ailments|
+|[**Diseases+**](https://steamcommunity.com/sharedfiles/filedetails/?id=2256624398)|• MedPods will ignore Genius and Inspiration hediffs<br>• MedPods will always treat Alienation, Epilepsy Seizure, Hallucinosis, Hypomania, Hypotimia and Ravings hediffs|
 |[**Dubs Bad Hygiene**](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268)|• MedPods will suspend all thirst, bladder and hygiene requirements for patients|
 |[**Elite Bionics Framework**](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571)|• MedPods will correctly use EBF's own body part max health calculations|
 |[**Expanded Prosthetics and Organ Engineering - Forked**](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302)|• Optimization nanobot hediffs will not cause pawns to go unconscious and get stuck in MedPods|
