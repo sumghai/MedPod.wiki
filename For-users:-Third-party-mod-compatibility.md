@@ -31,6 +31,10 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Humanoid Alien Races**](https://steamcommunity.com/workshop/filedetails/?id=839005762)|• Alien colonists and prisoners powered by this framework can generally use MedPods<br>• Specific alien races may be handled differently; see their respective entries for details|
 |[**infinity race**](https://steamcommunity.com/workshop/filedetails/?id=2628153067)|• Robots and mechs are blacklisted from ever using MedPods|
 |[**Mechanite Persona Traits**](https://steamcommunity.com/sharedfiles/filedetails/?id=2901218188)|• MedPods will always treat Internal Mechanite Gestation, Mechanite Capacity and Overload Boost hediffs|
+|[**MH: Android Tiers**](https://steamcommunity.com/sharedfiles/filedetails/?id=2974546748)|• Androids are blacklisted from ever using MedPods|
+|[**MH: Mechanical Biomimetics**](https://steamcommunity.com/sharedfiles/filedetails/?id=2974549926)|• Mechanical animals are blacklisted from ever using VetPods|
+|[**MH: Military Tiers**](https://steamcommunity.com/sharedfiles/filedetails/?id=2974551731)|• Military androids are blacklisted from ever using MedPods|
+|[**MH: Utility Drones**](https://steamcommunity.com/sharedfiles/filedetails/?id=3088039375)|• Utility drones are blacklisted from ever using MedPods|
 |[**Miho, the celestial fox**](https://steamcommunity.com/sharedfiles/filedetails/?id=2816826107)|• MedPods will ignore the horny fox lolis' Helianto light drug addiction and tolerance hediffs|
 |[**Mincho, The Mint Choco Slime ~ HAR ver.**](https://steamcommunity.com/workshop/filedetails/?id=2477501851)|• All mechanite-infused ice cream creatures are blacklisted from ever using MedPods|
 |[**Paniel the Automata**](https://steamcommunity.com/workshop/filedetails/?id=2649305776)|• Spaniel dog loli automatons are blacklisted from ever using MedPods|
