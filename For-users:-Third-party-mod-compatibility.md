@@ -18,7 +18,7 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Androids**](https://steamcommunity.com/sharedfiles/filedetails/?id=1541064015)<br>[**Androids for RW 1.4**](https://steamcommunity.com/sharedfiles/filedetails/?id=2889326293)|• Androids and droids are blacklisted from ever using MedPods|
 |[**Androids Expanded**](https://steamcommunity.com/sharedfiles/filedetails/?id=2559677674)|• Androids and droids are blacklisted from ever using MedPods|
 |[**BloodTypes + BloodBag (Continued)**](https://steamcommunity.com/workshop/filedetails/?id=2218473451)|• MedPods will ignore the blood type hediff|
-|[**Bundle of Traits**](https://steamcommunity.com/sharedfiles/filedetails/?id=2600986277)|• MedPods will ignore the congenital analgesia hediff|
+|[**Bundle of Traits**](https://steamcommunity.com/sharedfiles/filedetails/?id=2600986277)|• MedPods will ignore the congenital analgesia hediff (RW 1.4 only)|
 |[**Callistan Robotics**](https://steamcommunity.com/sharedfiles/filedetails/?id=1661171313)|• Robots are blacklisted from ever using MedPods|
 |[**Combat Extended**](https://steamcommunity.com/workshop/filedetails/?id=2890901044)|• MedPods will ignore the gasmask hediffs on pawns wearing gasmasks|
 |[**Common Ailments (Continued)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2194968364)|• MedPods will always treat all common ailments|
