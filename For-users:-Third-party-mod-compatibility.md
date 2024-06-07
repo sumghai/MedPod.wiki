@@ -49,6 +49,7 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Vanilla Factions Expanded - Pirates**](https://steamcommunity.com/workshop/filedetails/?id=2723801948)|• Pawns with Warcasket trait will never use MedPods<br>• MedPods will remove Shellcasket trait after treatment|
 |[**Vanilla Furniture Expanded - Spacer Module**](https://steamcommunity.com/sharedfiles/filedetails/?id=2028381079)|• MedPods will ignore the Refreshing Sleep hediff|
 |[**Vanilla Races Expanded - Android**](https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801)|• Basic and Awakened Androids are blacklisted from ever using MedPods|
+|[**Vanilla Races Expanded - Saurid**](https://steamcommunity.com/sharedfiles/filedetails/?id=2880990495)|• MedPods will ignore the egg fatigue and hyperthermic/hypothermic slowdown hediffs|
 |[**Vanilla Traits Expanded**](https://steamcommunity.com/workshop/filedetails/?id=2296404655)|• MedPods will remove Lush and Stoner traits after treatment|
 
 # Incompatible mods
