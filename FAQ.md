@@ -38,6 +38,13 @@ A: Several reasons:
 
 ***
 
+#### Q: Why do unconscious patients carried to MedPods from other beds drop their equipment?
+A: This is actually base game behaviour, and can just as easily be reproduced without the MedPod mod active by building two medical beds, scheduling an Anesthetize bill on a pawn, allow the pawn to be anesthetized in one bed, dev-mode deconstructing the unconscious pawn's bed and finally allowing the unconscious pawn to be carried to the other medical bed - they would still drop their equipment.
+
+Players concerned about this behaviour are encouraged to install [the Non uno Pinata mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1778821244), which prevents downed pawns dropping their equipment.
+
+***
+
 #### Q: Why doesn't the MedPod allow robot, android or other mechanical races?
 A: MedPods work by accelerated cellular regeneration to repair and rejuvenate the living cells and tissue in organic humanoids. Since robots, androids and other mechanical races don't have cells or organic components, MedPods shouldn't be able to treat them.
 
