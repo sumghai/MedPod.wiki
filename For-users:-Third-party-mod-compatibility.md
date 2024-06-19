@@ -30,6 +30,7 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Fallout Races: The Robots Pack 1.1**](https://steamcommunity.com/workshop/filedetails/?id=2105771457)|• Robots are blacklisted from ever using MedPods|
 |[**Genes Astartes**](https://steamcommunity.com/sharedfiles/filedetails/?id=2979961363)|• MedPods will ignore the Preomnor hediff|
 |[**Humanoid Alien Races**](https://steamcommunity.com/workshop/filedetails/?id=839005762)|• Alien colonists and prisoners powered by this framework can generally use MedPods<br>• Specific alien races may be handled differently; see their respective entries for details|
+|[**Hospitality**](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)|• Guests will use MedPods that are within the designated guest area and have the Allow Guest gizmo toggled on|
 |[**infinity race**](https://steamcommunity.com/workshop/filedetails/?id=2628153067)|• Robots and mechs are blacklisted from ever using MedPods|
 |[**Mechanite Persona Traits**](https://steamcommunity.com/sharedfiles/filedetails/?id=2901218188)|• MedPods will always treat Internal Mechanite Gestation, Mechanite Capacity and Overload Boost hediffs|
 |[**MH: Android Tiers**](https://steamcommunity.com/sharedfiles/filedetails/?id=2974546748)|• Androids are blacklisted from ever using MedPods|
