@@ -7,6 +7,11 @@ A: Make sure that:
 
 ***
 
+#### Q: Why aren't my pets/animals using VetPods?
+A: [See here](https://github.com/sumghai/MedPod/wiki/FAQ/_edit#q-why-arent-my-pawns-using-medpods).
+
+***
+
 #### Q: Why is the MedPod so unbalanced/overpowered/broken?
 A: The MedPod is already balanced with respect to:
 * The original MedPod from the [_Elysium_](https://en.wikipedia.org/wiki/Elysium_(film)) film
