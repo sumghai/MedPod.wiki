@@ -8,7 +8,7 @@ A: Make sure that:
 ***
 
 #### Q: Why aren't my pets/animals using VetPods?
-A: [See here](https://github.com/sumghai/MedPod/wiki/FAQ/_edit#q-why-arent-my-pawns-using-medpods).
+A: [See here](https://github.com/sumghai/MedPod/wiki/FAQ/#q-why-arent-my-pawns-using-medpods).
 
 ***
 
