@@ -8,13 +8,13 @@ However, compatibility patches are also included to handle special use cases, as
 |Royalty|• MedPod Lux variant available|
 |Ideology|• MedPods will *not* respect memes/precepts (e.g. scarring for Pain is Virture, drug use for High Life), and will continue to treat the associated hediffs as usual<br>• [See the FAQ for details](FAQ#q-why-doesnt-the-medpod-respect-ideology-dlc-memesprecepts-eg-scarring-for-pain-is-virture-drug-use-for-high-life)|
 |Biotech|• MedPods will always treat bio-starvation, bloodfeeder mark, gene loss shock, hemogen craving and scanning sickness hediffs<br>• MedPods will never treat gene regrowing, genetically-induced drug dependency, implanted IUD, lactating, tubal ligation and vasectomy hediffs<br>• MedPods will never treat pawns with deathresting, deathrest exhaustion, pregnancy labor, vat growing, vat learning and xenogermination coma hediffs<br>• MedPods will refill hemogen for Sanguophages after treatment|
-|Anomaly|• MedPods will always treat blood rage, crumbling/crumbled mind, death refusal sickness, duplicate sickness, flesh tentacle, flesh whip, fleshmass lung and fleshmass stomach hediffs<br>• MedPods will never treat inhumanization and psychically dead hediffs<br>• MedPods will treat rage speed hediff only when patients undergo treatments for other, more critical conditions|
+|Anomaly|• MedPods will always treat blood rage, crumbling/crumbled mind, death refusal sickness, duplicate sickness, flesh tentacle, flesh whip, fleshmass lung, fleshmass stomach and metalhorror implantation hediffs<br>• MedPods will never treat inhumanization and psychically dead hediffs<br>• MedPods will treat rage speed hediff only when patients undergo treatments for other, more critical conditions|
 
 # Compatible mods
 |Mod|Details|
 |---|---|
 |[**Alpha Genes**](https://steamcommunity.com/workshop/filedetails/?id=2891845502)|• Pawns with Brittle Bones genes will not get injured when using MedPods|
-|[**Altered Carbon: Ultratech Unleashed**](https://steamcommunity.com/sharedfiles/filedetails/?id=2196278117)|• Empty sleeves will not be carried to MedPods|
+|[**Altered Carbon 2: ReSleeved**](https://steamcommunity.com/sharedfiles/filedetails/?id=2196278117)|• Empty sleeves will not be carried to MedPods|
 |[**Android Tiers**](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)|• Androids are blacklisted from ever using MedPods|
 |[**Androids**](https://steamcommunity.com/sharedfiles/filedetails/?id=1541064015)<br>[**Androids for RW 1.4**](https://steamcommunity.com/sharedfiles/filedetails/?id=2889326293)|• Androids and droids are blacklisted from ever using MedPods|
 |[**Androids Expanded**](https://steamcommunity.com/sharedfiles/filedetails/?id=2559677674)|• Androids and droids are blacklisted from ever using MedPods|
