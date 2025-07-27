@@ -40,7 +40,7 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Miho, the celestial fox**](https://steamcommunity.com/sharedfiles/filedetails/?id=2816826107)|• MedPods will ignore the horny fox lolis' Helianto light drug addiction and tolerance hediffs|
 |[**Mincho, The Mint Choco Slime ~ HAR ver.**](https://steamcommunity.com/workshop/filedetails/?id=2477501851)|• All mechanite-infused ice cream creatures are blacklisted from ever using MedPods|
 |[**No more Riceworld**](https://steamcommunity.com/sharedfiles/filedetails/?id=2990082269)|• MedPods will ignore all Full of [nutrient] hediffs|
-|[**Paniel the Automata**](https://steamcommunity.com/workshop/filedetails/?id=2649305776)|• Spaniel dog loli automatons are blacklisted from ever using MedPods|
+|[**Paniel the Automata**](https://steamcommunity.com/workshop/filedetails/?id=2649305776)<br>[**Paniel the Automata[1.6]**](https://steamcommunity.com/sharedfiles/filedetails/?id=3305504186)|• Spaniel dog loli automatons are blacklisted from ever using MedPods|
 |[**Playable Geth**](https://steamcommunity.com/workshop/filedetails/?id=1819987395)|• Geth are blacklisted from ever using MedPods|
 |[**Rabbie The Moonrabbit race**](https://steamcommunity.com/workshop/filedetails/?id=1837246563)|• MedPods will ignore the rabbit lolis' Planetarium addiction hediff|
 |[**Rimatomics**](https://steamcommunity.com/workshop/filedetails/?id=1127530465)|• MedPods will always treat Radiation Buildup hediff|
