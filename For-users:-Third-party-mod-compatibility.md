@@ -43,7 +43,6 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Paniel the Automata**](https://steamcommunity.com/workshop/filedetails/?id=2649305776)<br>[**Paniel the Automata[1.6]**](https://steamcommunity.com/sharedfiles/filedetails/?id=3305504186)|• Spaniel dog loli automatons are blacklisted from ever using MedPods|
 |[**Playable Geth**](https://steamcommunity.com/workshop/filedetails/?id=1819987395)|• Geth are blacklisted from ever using MedPods|
 |[**Rabbie The Moonrabbit race**](https://steamcommunity.com/workshop/filedetails/?id=1837246563)|• MedPods will ignore the rabbit lolis' Planetarium addiction hediff|
-|[**Rimatomics**](https://steamcommunity.com/workshop/filedetails/?id=1127530465)|• MedPods will always treat Radiation Buildup hediff|
 |[**Rimsec Security**](https://steamcommunity.com/workshop/filedetails/?id=2323762086)|• Robots are blacklisted from ever using MedPods|
 |[**Save Our Ship 2**](https://steamcommunity.com/workshop/filedetails/?id=1909914131)|• Foamgel pawns are blacklisted from ever using MedPods|
 |[**specter race**](https://steamcommunity.com/workshop/filedetails/?id=2569179454)|• Mechanical space vorlons are blacklisted from ever using MedPods|
