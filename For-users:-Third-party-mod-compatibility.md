@@ -13,6 +13,7 @@ However, compatibility patches are also included to handle special use cases, as
 # Compatible mods
 |Mod|Details|
 |---|---|
+|[**ABF: Civil Synstructs**](https://steamcommunity.com/sharedfiles/filedetails/?id=3288470622)<br>[**ABF: Martial Synstructs**](https://steamcommunity.com/sharedfiles/filedetails/?id=3288476007)<br>[**ABF: Utility Synstructs**](https://steamcommunity.com/sharedfiles/filedetails/?id=3288482799)<br>[**ABF: Synstruct Biomimetics**](https://steamcommunity.com/sharedfiles/filedetails/?id=3288479776)<br>[**ABF: Synstruct Masquerade**](https://steamcommunity.com/sharedfiles/filedetails/?id=3602761212)<br>|• Synstructs are blacklisted from ever using MedPods|
 |[**Alpha Genes**](https://steamcommunity.com/workshop/filedetails/?id=2891845502)|• Pawns with Brittle Bones genes will not get injured when using MedPods|
 |[**Altered Carbon 2: ReSleeved**](https://steamcommunity.com/sharedfiles/filedetails/?id=2196278117)|• Empty sleeves will not be carried to MedPods|
 |[**Android Tiers**](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)|• Androids are blacklisted from ever using MedPods|
