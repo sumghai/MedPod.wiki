@@ -4,7 +4,7 @@ A: Make sure that:
 * The MedPod is not forbidden
 * MedPods for prisoners should be built in the same room as the prisoner barracks
 * Pawns have a clear unobstructed path to the MedPod (e.g. doors must be unlocked, or door access permissions mods configured to allow passage)
-* Pawns have their medical care level in the Health tab set to Industrial-tech or Best quality medicines
+* Pawns (including prisoners) have their medical care level in the Health tab set to Industrial-tech or Best quality medicines
 
 ***
 
