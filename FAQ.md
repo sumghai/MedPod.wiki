@@ -88,6 +88,13 @@ If your colony owns advanced Glittertech/Ultratech facilities such as MedPods, i
 
 ***
 
+#### Q: Why am I seeing so many MedPod-related messages in the Debug Log?
+A: Those messages are used for troubleshooting MedPod, and will only appear outside of regular gameplay if you have God Mode enabled.
+
+To suppress those messages, turn off God Mode.
+
+***
+
 #### Q: Could you add mod options?
 A: No, mod options are not planned. This is meant to be a far less fiddly mod than Replimat.
 
